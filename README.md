@@ -247,4 +247,8 @@ npm run dev
 - Configure MongoDB Atlas and network rules securely.
 - Use strong `JWT_SECRET` in production.
 - Serve uploads from persistent storage for production workloads.
+<<<<<<< HEAD
 - Add HTTPS-only deployment (required for reliable screen sharing in production browsers).
+=======
+- Add HTTPS-only deployment (required for reliable screen sharing in production browsers).
+>>>>>>> 0419bdb0a0e78a7cb49169d878e4d6754d798a9c
